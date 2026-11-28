@@ -1,0 +1,2 @@
+'RollerCoaster.maximum_ratio_tendsto_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RollerCoaster.permutationMaximum_ratio_tendsto_two' depends on axioms: [propext, Classical.choice, Quot.sound]

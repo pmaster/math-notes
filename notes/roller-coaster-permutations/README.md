@@ -51,3 +51,7 @@ By the superadditive lemma, $A_n/n$ has a limit $\alpha$; it is bounded because 
 The all-subsequence problem of counting maximizers in each size remains open. Botler and Netto use weighted triples to study its finite optima. [Botler and Netto, *New Bounds on Roller Coaster Permutations*](https://doi.org/10.5753/etc.2021.16378)
 
 The [exhaustive check](verify.py) tests the deletion formula, the equality criteria and the lexicographically first maximizer on every permutation of lengths four through nine.
+
+## Formal proof of Question 7.1
+
+The Lean theorem `RollerCoaster.permutationMaximum_ratio_tendsto_two` proves the limit for the maximum over permutations of the integers from 0 through $n-1$. It defines the runs and the subsequence score and proves that replacing distinct entries by their ranks preserves the score. The file was checked with Lean 4.33.1. [Lean proof](Ratio.lean) · [Axiom report](axioms.txt)
