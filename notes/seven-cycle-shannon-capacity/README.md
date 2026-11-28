@@ -10,6 +10,8 @@ The exact number of words is the integer $M$ in the [certificate](certificate.js
 
 ## Construction and verification
 
+The November 26 manuscript *Coordinated Edits of Rectangle Codes* reports a 700-dimensional rate strictly between $3.258840600867091819$ and $3.258840600867091820$, improving İnan’s November 25 construction at that dimension. [November 26 manuscript and certificate](https://github.com/k4its1t/c7-shannon-capacity-certificates/tree/3f675ffc63f3d9f6189dbca61c8e7cc9d8c0002a/coordinated-edits)
+
 André Röhrig reported $3.25883916095583330$ in the same 680 dimensions on November 24, 2026. His certificate contains more words than ours, and his verifier uses the same two-bit neutral/active calculation described below. On November 25 Emirhan İnan reported $3.2588405876641976$ in 700 dimensions. Both updates to the optimization constants table were open on November 28. Our code gives an independent improvement over Tang’s specific 680-dimensional construction. [Röhrig’s construction and method](https://github.com/AndreRoehrig/optimization-constants-certificates/blob/812a0aa62e5ca32d6c3d09efa98045dca0bc6489/notes/c9.md) · [November 24 report](https://github.com/teorth/optimizationproblems/pull/392) · [İnan’s certificate](https://doi.org/10.5281/zenodo.24517880) · [November 25 report](https://github.com/teorth/optimizationproblems/pull/398)
 
 An independent code in dimension $d$ consists of words in $(\mathbb Z/7\mathbb Z)^d$ such that each distinct pair differs by a residue outside $\{0,1,-1\}$ in at least one coordinate. A code of size $M$ gives the lower bound $M^{1/d}$ for the Shannon capacity.

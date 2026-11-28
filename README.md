@@ -21,7 +21,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 ## Combinatorics, geometry and topology
 
 - [At most 763 points in an eight-dimensional ternary cap](notes/ternary-cap-dimension-eight/) strengthens the upper bound obtained from the seven-dimensional cap bound. The largest known construction has 512 points.
-- [A 680-dimensional code for the seven-cycle](notes/seven-cycle-shannon-capacity/) improves Leo Tang’s code and certifies a capacity greater than $3.25883902501314513$. André Röhrig and Emirhan İnan earlier reported higher bounds in 680 and 700 dimensions.
+- [A 680-dimensional code for the seven-cycle](notes/seven-cycle-shannon-capacity/) improves Leo Tang’s code and certifies a capacity greater than $3.25883902501314513$. Previously reported bounds include Röhrig’s $3.25883916095583330$ in 680 dimensions and the November 26 certificate giving $3.258840600867091819$ in 700 dimensions.
 - [The growth rate of square cuts](notes/square-cut-growth/) proves existence of the exponential growth constant for equal-area, equal-perimeter lattice cuts counted up to square symmetries.
 - [Three-branch-point covers](notes/three-branch-point-covers/) gives transitive permutation witnesses for all 8,656 admissible triples of first two orders 2 and 3 in degrees 32 through 36, together with constructions in unbounded degree. Lean also verifies the complete degree-32 case.
 - [Transitive triples with few short cycles](notes/three-branch-point-covers/asymptotic-transitive-triples.md) gives a uniform asymptotic count for three prescribed symmetric-group conjugacy classes. A bound on short cycles and a reciprocal-sum condition suffice.
