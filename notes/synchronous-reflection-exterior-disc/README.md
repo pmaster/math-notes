@@ -46,30 +46,10 @@ A_t=\int_0^t\left|Y_s^{-2}-X_s^{-2}\right|^2\,ds.
 $$
 Injectivity gives $M_0\ne0$, including when either particle starts on the boundary. The martingale observation and $|X_t-Y_t|\ge |M_t|/2$ prove the assertion.
 
-## Ellipses
+## Formal proof for the exterior of a disc
 
-Up to translation and rotation an ellipse with positive semiaxes $a+b,a-b$ has $a>b\ge0$. Its closed exterior is parametrized by
-$$
-z=f(\zeta)=a\zeta+b/\zeta,\qquad |\zeta|\ge1 .
-$$
-The circle $|\zeta|=r$ maps to the ellipse with semiaxes $ar+b/r,ar-b/r$. Both semiaxes strictly increase for $r\ge1$, and these nested ellipses fill the exterior. The difference formula
-$$
-f(\zeta)-f(\eta)=(\zeta-\eta)(a-b/(\zeta\eta))
-$$
-shows $|f(\zeta)-f(\eta)|\ge(a-b)|\zeta-\eta|$. Also $f'\ne0$ on a neighborhood of the closed exterior. Define the holomorphic function $S$ there by $S(f(\zeta))=a/\zeta+b\zeta$, and set $h(z)=z+\overline{S(z)}$.
+For every fixed pair of distinct starts, almost surely there is an ε > 0 such that the particles are at least ε apart at arbitrarily late times. The proof begins with two independent real Brownian coordinates and the two reflection equations. It applies to every disc center and positive radius. The file compiles with Lean and Mathlib v4.33.1. [Complete proof, theorem `ExteriorDisc.separation_ae`](Nonconvergence.lean)
 
-For $\zeta=re^{i\theta}$,
-$$
-h(f(\zeta))=(r+r^{-1})(ae^{i\theta}+be^{-i\theta}).
-$$
-The real-linear map $u\mapsto au+b\bar u$ is invertible because $a>b$. Applied to the radial disc map above, it proves that $h$ is injective and Lipschitz with constant at most $2(a+b)/(a-b)$. The displayed radial derivative vanishes at $r=1$. Since $f$ is conformal with nonzero derivative there, the image of the radial direction is the normal to the ellipse. Hence $\partial_n h=0$ on its boundary.
+The estimate at the heart of the proof controls the probability that the particles come very close before their transformed separation leaves a fixed annulus. A circle-mean identity gives a bound on each increment of a clipped logarithm. Summing the errors over a uniform mesh and taking its limit gives a bound independent of the time horizon.
 
-Itô's formula now gives
-$$
-d[ h(X_t)-h(Y_t) ]=\overline{S'(X_t)-S'(Y_t)}\,d\bar B_t .
-$$
-The same martingale observation and Lipschitz bound prove the almost sure assertion for the ellipse.
-
-Cranston and Le Jan proved that the exterior-disc particles never meet at finite time. Their exterior theorem leaves the long-time separation open. Burdzy, Chen and Jones computed a vanishing Lyapunov coefficient for the exteriors of discs and ellipses and explicitly posed the disc convergence question. [Cranston and Le Jan, section 2](https://www.numdam.org/item/AIHPB_1989__25_2_99_0/) · [Burdzy, Chen and Jones, section 2](https://arxiv.org/abs/math/0501486)
-
-Lean verifies the unit-disc coordinate’s harmonicity, injectivity, distance bound, normal derivative and covariance calculation, together with deterministic consequences of a continuous nondecreasing clock. Two further lemmas derive almost sure late separation from annular probability bounds, and arbitrarily late large Brownian excursions from the one-time Gaussian laws. The applications of Itô’s formula, the conformal martingale time change and the infinite-occupation argument are given in the written proofs. [Disc coordinate and time change](ExteriorCore.lean) · [Annular bound](AnnularSeparation.lean) · [Brownian excursions](BrownianExcursions.lean)
+The written arguments also establish that the limit inferior is zero and the limit superior is infinite for discs and ellipses. The separate files verify the harmonic coordinate, a general annular separation criterion, and Brownian excursions. [Disc coordinate](ExteriorCore.lean) · [Annular separation](AnnularSeparation.lean) · [Brownian excursions](BrownianExcursions.lean)

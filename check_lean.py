@@ -16,6 +16,7 @@ PROOFS = {
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 AUXILIARY = [
     "notes/brownian-frontier-intersections/CutAtTwoVisits.lean",
+    "notes/synchronous-reflection-exterior-disc/Nonconvergence.lean",
     "notes/synchronous-reflection-exterior-disc/ExteriorCore.lean",
     "notes/synchronous-reflection-exterior-disc/AnnularSeparation.lean",
     "notes/synchronous-reflection-exterior-disc/BrownianExcursions.lean",
