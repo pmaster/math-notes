@@ -1,6 +1,6 @@
 # Synchronous reflected Brownian motions outside a disc
 
-Peter Master with OpenAI Codex, November 28, 2026.
+Peter Master with OpenAI Codex, November 28, 2026. [Archived version 1.0](https://doi.org/10.5281/zenodo.24630278)
 
 For every fixed pair of distinct starting points in the closed exterior of a disc, the distance between the synchronously reflected particles has strictly positive limit superior almost surely. This answers Problem 5(ii) on Burdzy's list affirmatively and Problem 2.6 of Burdzy, Chen and Jones negatively. The same conclusion holds for the exterior of every nondegenerate ellipse. [Burdzy, Problem 5(ii)](https://sites.math.washington.edu/~burdzy/open.pdf) · [Burdzy, Chen and Jones, Problem 2.6](https://arxiv.org/abs/math/0501486)
 
