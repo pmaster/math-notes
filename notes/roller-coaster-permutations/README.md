@@ -57,3 +57,5 @@ The [exhaustive check](verify.py) tests the deletion formula, the equality crite
 The Lean theorem `RollerCoaster.permutationMaximum_ratio_tendsto_two` proves the limit for the maximum over permutations of the integers from 0 through $n-1$. It defines the runs and the subsequence score and proves that replacing distinct entries by their ranks preserves the score. The file was checked with Lean 4.33.1. [Lean proof](Ratio.lean) · [Axiom report](axioms.txt)
 
 The inversion graph of every maximizing permutation of length at least five is connected. At length four, $2143$ is the unique exception. [Proof of the sharp connectivity threshold](Connectedness.md)
+
+[Exact counts at lengths 30 through 33](finite-counts/) give four maximizers at each even length and 1,024 at each odd length in this range.
