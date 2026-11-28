@@ -36,6 +36,8 @@ The mixed-degree construction also permits the bound $E\le f+g-1$ in the cubic c
 
 The separate [heptagon–octagon theorem](heptagons-and-octagons/) gives a necessary and sufficient condition in every degree when the third partition has both widths 7 and 8 and each of the first two permutations has a fixed point. Its construction and 38 finite diagrams are included.
 
+An [asymptotic count for triples with few short cycles](asymptotic-transitive-triples.md) allows arbitrary mixtures of long cycles. Under the hyperbolic reciprocal-sum condition, the uniform count gives transitive product-one realizations in all sufficiently large sign-compatible degrees.
+
 ## Independent counts
 
 [counts.csv](counts.csv) gives the number of ordered pairs of the prescribed first two types whose product equals a **fixed** permutation of the third type, and the number of those pairs that act transitively. The smallest transitive count in the table is 329,472. It occurs at degree 35 with $f=1$, $g=8$, and $C=(3,32)$.
