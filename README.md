@@ -22,6 +22,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 ## Combinatorics, geometry and topology
 
 - [Matroid basis weights in cyclic groups of order $4q$](notes/matroid-basis-weights/) proves the Schrijver–Seymour stabilizer bound for every odd prime $q$ and every finite matroid.
+- [Two questions on roller coaster permutations](notes/roller-coaster-permutations/) characterizes the maximizers after one deletion and proves the successive all-subsequence maxima have ratio tending to two.
 - [Finite tests for matroid basis weights](notes/matroid-basis-weights/finite-tests/) bounds the rank and corank of a counterexample minor by $k(k+1)/2$ for $k$ attainable sums. It also gives a decision procedure over all abelian groups for any fixed number of label classes.
 - [Upper bounds for ternary caps](notes/ternary-cap-dimension-eight/upper-bounds/) proves that a ternary cap has at most 763, 2,050 and 5,569 points in dimensions eight, nine and ten, respectively. The [short dimension-eight proof](notes/ternary-cap-dimension-eight/) includes an enumerated certificate for its 884 possible hyperplane profiles.
 - [A 680-dimensional code for the seven-cycle](notes/seven-cycle-shannon-capacity/) improves Leo Tang’s code and certifies a capacity greater than $3.25883902501314513$. Previously reported bounds include Röhrig’s $3.25883916095583330$ in 680 dimensions and the November 26 certificate giving $3.258840600867091819$ in 700 dimensions.
