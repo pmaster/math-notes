@@ -2,7 +2,7 @@
 
 Peter Master with OpenAI Codex, November 28, 2026.
 
-For every smooth strictly convex planar obstacle, the exterior Lyapunov coefficient of Burdzy, Chen and Jones is nonnegative. It vanishes exactly for ellipses, including disks. The proof uses cross-ratios of the inverse images of four normal directions on the circle. It applies when curvature vanishes at individual points, and requires no symmetry. We also compute the coefficient for [a family that includes nonconvex obstacles](LaurentFamily.md). The conjecture for arbitrary smooth simply connected obstacles remains open. [BCJ, Proposition 2.4 and Conjecture 2.5](https://arxiv.org/pdf/math/0501486)
+For every smooth strictly convex planar obstacle, the exterior Lyapunov coefficient of Burdzy, Chen and Jones is nonnegative. It vanishes exactly for ellipses, including disks. The proof uses cross-ratios of the inverse images of four normal directions on the circle. It applies when curvature vanishes at individual points, and requires no symmetry. We also compute the coefficient for [a family that includes nonconvex obstacles](LaurentFamily.md). The [full proof for every smooth simply connected obstacle](GlobalExteriorLyapunov.md) establishes both parts of Conjecture 2.5, and characterizes the minimizing circle maps in every positive degree. [BCJ, Proposition 2.4 and Conjecture 2.5](https://arxiv.org/pdf/math/0501486)
 
 ## The circle formula
 
