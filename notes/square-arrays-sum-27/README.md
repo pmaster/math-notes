@@ -57,3 +57,5 @@ $$T_{n+6}+14T_{n+2}=7T_{n+4}+8T_n\qquad(n\ge2).$$
 The same transfer gives $T_2,\ldots,T_7=28,88,180,412,772,1684$. These six values and the recurrence imply $4\mid T_n$ for every $n\ge2$. Dividing by four gives the recurrence for $a_n$ and initial values $7,22,45,103,193,421$. The denominator obtained directly from the recurrence is $(1-x^2)(1-2x^2)(1-4x^2)$. Substitution of the initial values in the numerator and cancellation of $1+x$ gives the displayed generating function.
 
 On each parity the characteristic polynomial is $(z-1)(z-2)(z-4)$. The two explicit formulas above satisfy the recurrence and give the six initial values, which determines both subsequences. A second calculation counts arrays directly by adjoining an entire bottom row at a time. It checks all six initial values independently. [Row-by-row check](rowcheck.py)
+
+[A direct count with a nine-row transition table](TransitionTable.md) gives the two closed forms by summing geometric series.
