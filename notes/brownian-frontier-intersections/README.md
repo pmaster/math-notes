@@ -1,6 +1,6 @@
 # A rectifiable curve through the intersection of two Brownian frontiers
 
-Peter Master, with OpenAI Codex · 28 November 2026
+Peter Master, with OpenAI Codex · 28 November 2026. [Archived version 1.0](https://doi.org/10.5281/zenodo.24629946)
 
 Let $W:[0,1]\to\mathbb C$ be planar Brownian motion and let $K=W[0,1]$. Almost surely, for every two distinct complementary components $U,V$ of $K$, the set
 $$
