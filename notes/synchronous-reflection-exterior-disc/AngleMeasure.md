@@ -2,7 +2,7 @@
 
 Peter Master with OpenAI Codex, November 28, 2026.
 
-Burdzy, Chen and Jones asked for a direct way to deduce the exterior ellipse's vanishing Lyapunov coefficient from the disc's. Bálint Virág had already proved the value. We give a change of variables that works for every nonnegative observable of the pair of unoriented normals. Conversely, equality for the squared sine of the angle alone characterizes ellipses among smooth simply connected obstacles. The question about equality for the logarithm alone remains open. [Burdzy, Chen and Jones, Proposition 2.4 and Conjecture 2.5](https://arxiv.org/abs/math/0501486)
+Burdzy, Chen and Jones asked for a direct way to deduce the exterior ellipse's vanishing Lyapunov coefficient from the disc's. Bálint Virág had already proved the value. We give a change of variables that works for every nonnegative observable of the pair of unoriented normals. Conversely, equality for the squared sine of the angle alone characterizes ellipses among smooth simply connected obstacles. For the original logarithmic coefficient, a [separate proof](../exterior-lyapunov-inequality/) establishes nonnegativity and the ellipse equality case for smooth strictly convex obstacles. [Burdzy, Chen and Jones, Proposition 2.4 and Conjecture 2.5](https://arxiv.org/abs/math/0501486)
 
 ## Two changes of variables
 
