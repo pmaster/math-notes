@@ -6,6 +6,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 - [A sharp lower threshold for online permutation embedding](notes/online-permutation-embedding/) answers Question 1.8 of Altschuler, Dubroff and Tikhomirov. The tail bound applies to every prescribed pattern and every online algorithm. A second proof gives the corresponding asymptotic median threshold for finite permutation hosts. [Archived version 1.0](https://doi.org/10.5281/zenodo.24629454)
 - [An upper bound for random permutation universality](notes/random-permutation-universality/) proves simultaneous containment of all length-$k$ patterns with high probability above $0.50568k^2$. The note explains how it uses Altschuler, Dubroff and Tikhomirov’s online bound, and credits Adam Ever-Hadani’s earlier obstruction and monotone-inflation result.
+- [A rectifiable curve through two Brownian frontiers](notes/brownian-frontier-intersections/) answers Christopher Bishop’s Question 18. Almost surely, the common boundary of any two distinct complementary components of a planar Brownian trace has upper box dimension at most $3/4$ when nonempty and lies in a finite-length curve.
 - [Shy couplings and deterministic maps](notes/rigid-shy-couplings/) constructs a stepped domain that admits a shy coupling of reflected Brownian motions, while every pair related by a measurable function of the current position approaches arbitrarily closely. The probabilistic argument is written out. Lean checks the auxiliary results identified in the note.
 
 ## Number theory
