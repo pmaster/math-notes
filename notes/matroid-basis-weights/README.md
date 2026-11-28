@@ -54,6 +54,8 @@ Consider a copy-basis whose sum belongs to $C$. All its original elements have $
 
 If that common type is $P$, take a sum from $C$ and alter one of its chosen element labels by any member of $P$. The new choice is allowed and stays in $C$. This proves $S\cap C$ is $P$-periodic. The other coset is full, so $P$ is a period of $S$. For the other type the same argument gives period $Q$. Both conclusions contradict $H=0$, proving the bound.
 
+The [index-three argument](three-residues/) proves the bound for cyclic groups of order $9q$ with $q$ prime and $q\ne 3$, and for every abelian group of order 12 or 18.
+
 ## Earlier results
 
 DeVos, Goddyn and Mohar prove the bound for cyclic groups of prime-power order and for groups whose order is a product of two primes. Hamidoune and da Silva assume that every nonzero difference of element labels generates the cyclic group. Ferudun allows any abelian group when the labels occupy at most four stabilizer cosets. The theorem above allows arbitrary labels and any number of classes in the cyclic groups of order $4q$.
