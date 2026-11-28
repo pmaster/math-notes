@@ -1,7 +1,36 @@
 # Mathematics notes
 
-Research notes by Peter Master, with OpenAI Codex. Each note links to its original question and identifies which results have been checked in Lean.
+Research by Peter Master with OpenAI Codex. The notes link to the original questions, give the arguments, and state which conclusions have been checked in Lean.
 
 ## Probability
 
-[A sharp lower threshold for online permutation embedding](notes/online-permutation-embedding/) answers Question 1.8 of Altschuler, Dubroff and Tikhomirov. It includes an extension to finite random permutations and three Lean-checked lemmas.
+- [A sharp lower threshold for online permutation embedding](notes/online-permutation-embedding/) answers Question 1.8 of Altschuler, Dubroff and Tikhomirov. The tail bound applies to every prescribed pattern and every online algorithm. A second proof gives the corresponding asymptotic median threshold for finite permutation hosts. [Archived version 1.0](https://doi.org/10.5281/zenodo.24629454)
+- [An upper bound for random permutation universality](notes/random-permutation-universality/) proves simultaneous containment of all length-$k$ patterns with high probability above $0.50568k^2$. The note explains how it uses Altschuler, Dubroff and Tikhomirov’s online bound, and credits Adam Ever-Hadani’s earlier obstruction and monotone-inflation result.
+- [Shy couplings and deterministic maps](notes/rigid-shy-couplings/) constructs a stepped domain that admits a shy coupling of reflected Brownian motions, while every pair related by a measurable function of the current position approaches arbitrarily closely. The probabilistic argument is written out. Lean checks the auxiliary results identified in the note.
+
+## Number theory
+
+- [A greedy permutation defined by coprimality](notes/greedy-coprime-permutation/) proves that every positive integer occurs once in OEIS A400792.
+- [The unique nondeficient term in A387724](notes/prime-power-divisor-sums/) identifies 6 and proves a strict shifted-divisor-sum inequality for every other term.
+- [Decimal remainder numbers](notes/decimal-remainder-numbers/) proves that OEIS A284814 vanishes from index 15 onward.
+- [Geodesics between highly composite numbers](notes/highly-composite-geodesics/) gives consecutive records of normalized capacity $351/704$, refuting both of Mantovanelli’s half-capacity conjectures.
+
+## Combinatorics, geometry and topology
+
+- [The growth rate of square cuts](notes/square-cut-growth/) proves existence of the exponential growth constant for equal-area, equal-perimeter lattice cuts counted up to square symmetries.
+- [Three-branch-point covers](notes/three-branch-point-covers/) gives transitive permutation witnesses for all 8,656 admissible triples of first two orders 2 and 3 in degrees 32 through 36, together with constructions in unbounded degree. Lean also verifies the complete degree-32 case.
+- [Completion identities for reloids](notes/reloid-completions/) classifies Victor Porton’s five proposed identities. The first three fail and the last two hold for arbitrary types.
+- [Orbital graph polynomials](notes/orbital-graph-polynomials/) gives an independent 48-vertex certificate for a question of Melanie Gerling. The Omega Institute had already exhibited a counterexample on a connected star.
+
+## Checking the Lean proofs
+
+The project uses Lean 4.33.1. The Lake manifest pins Mathlib at commit `0df444a360eaa60ab8c11dca51a86af692955474`. With Elan and Python 3.10 or later, run these commands from the repository root.
+
+```sh
+lake exe cache get
+python check_lean.py
+```
+
+The script builds the proof modules, checks each conclusion against its statement, reports its axiom dependencies, and replays the auxiliary Lean files for the probability notes. The [statement modules](OMAStatements/) preserve the original theorem signatures, including their declaration placeholders. Each [completed proof](MathNotes/) uses the original name `OMA.solution` or `OMA.disproof` in its own module, so the checker imports one proof at a time. The checker accepts only `propext`, `Classical.choice`, and `Quot.sound` as dependencies of those conclusions. Run `lake build +MathNotes.GreedyCoprime`, for example, to build one proof.
+
+The [degree-32 certificate](notes/three-branch-point-covers/lean/) has its own instructions for generating and checking its 874 witnesses. Each note with a separate numerical check includes a command for that check.

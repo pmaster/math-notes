@@ -1,6 +1,6 @@
 # A sharp lower threshold for online permutation embedding
 
-Peter Master (@pmaster), with OpenAI Codex (GPT-6.2 Astra). November 28, 2026.
+Peter Master (@pmaster), with OpenAI Codex (GPT-6.2 Astra). November 28, 2026. [Archived version 1.0](https://doi.org/10.5281/zenodo.24629454)
 
 Let $\pi\in S_k$ be a prescribed pattern and let $\beta(\pi)$ be the infimum of the expected completion time over online algorithms embedding $\pi$ in an iid uniform $[0,1]$ stream. An algorithm must accept its selected observations in the target's position order, irrevocably at their arrival. Write $T$ for its completion time. The following bound holds for every such algorithm, including algorithms with an independent random seed.
 
@@ -68,4 +68,4 @@ The October EPOCH preprint treats a different question about alternating targets
 
 A second proof applies the padded potential to a uniformly random finite permutation, where the algorithm sees each arriving rank and knows the size of the host. It gives the matching lower bound for the median threshold in Proposition 1.15 of the original paper. [Finite-host proof](finite-host.md)
 
-Lean 4.33.1 and Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474` check the pointwise Bellman gain bound, the conservation of virtual lengths, and the integral bound for a padded observation window. The Bellman area identity and integrability are explicit hypotheses of the analytic lemmas. The probability argument and its application to every online policy are written proofs. Run `lake env lean /path/to/BellmanDrop.lean` in a project using that Mathlib revision. [Formal lemmas](BellmanDrop.lean) · [Kernel audit](axioms.log)
+Lean 4.33.1 and Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474` check the pointwise Bellman gain bound, the conservation of virtual lengths, and the integral bound for a padded observation window. The Bellman area identity and integrability are explicit hypotheses of the analytic lemmas. The probability argument and its application to every online policy are written proofs. From the repository root, run `lake env lean notes/online-permutation-embedding/BellmanDrop.lean`. [Formal lemmas](BellmanDrop.lean) · [Kernel audit](axioms.log)
