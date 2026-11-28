@@ -6,6 +6,8 @@ For every fixed pair of distinct starting points in the closed exterior of a dis
 
 In fact the separation has infinite limit superior and zero limit inferior almost surely for every such pair of starts. [Proof of both limits](Unbounded.md)
 
+A companion note gives a direct derivation of Virág’s vanishing excursion coefficient for ellipses and characterizes ellipses by a squared-sine integral. [The excursion angle measure](AngleMeasure.md)
+
 ## A conformal martingale observation
 
 Let $M$ be a continuous complex local martingale starting at a deterministic $m\ne0$. Suppose its real and imaginary parts have the same quadratic variation $A_t$ and zero cross-variation. Then
