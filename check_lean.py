@@ -15,6 +15,7 @@ PROOFS = {
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 AUXILIARY = [
+    "notes/brownian-frontier-intersections/CutAtTwoVisits.lean",
     "notes/online-permutation-embedding/BellmanDrop.lean",
     "notes/random-permutation-universality/ShiftPacking.lean",
     "notes/rigid-shy-couplings/Intertwining.lean",

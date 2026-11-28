@@ -41,3 +41,5 @@ Consequently $E\subseteq C_{L_1}\cup\cdots\cup C_{L_m}$. Fact 3 and finite stabi
 ## From box covers to a finite-length curve
 
 For any fixed $s\in(3/4,1)$, at scale $2^{-n}$ at most $O(2^{ns})$ dyadic squares meet $E$. In a large root square containing $E$, take the centers of the occupied squares and join each to its parent center. The total length is $O(\sum_n 2^{-n(1-s)})<\infty$. Traverse each finite subtree once in each direction, starting at the root, and parametrize at speed at most one on a common bounded interval, waiting at the root after completion. A uniformly convergent subsequence exists by Arzelà–Ascoli. Every occupied center belongs to the limiting image, since all sufficiently deep tours visit it and their visit times have convergent subsequences. Every point of $E$ is a limit of occupied centers. The limiting Lipschitz curve therefore contains $E$. The same probability-one event applies to every pair of components.
+
+Lean verifies that if a point separates the endpoints of a continuous path within its trace and is visited once or twice in the interior, then one of its visits is a cut time. [Formal lemma](CutAtTwoVisits.lean)
