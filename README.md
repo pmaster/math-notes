@@ -19,6 +19,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 - [The growth rate of square cuts](notes/square-cut-growth/) proves existence of the exponential growth constant for equal-area, equal-perimeter lattice cuts counted up to square symmetries.
 - [Three-branch-point covers](notes/three-branch-point-covers/) gives transitive permutation witnesses for all 8,656 admissible triples of first two orders 2 and 3 in degrees 32 through 36, together with constructions in unbounded degree. Lean also verifies the complete degree-32 case.
+- [Connected covers with cusp widths 7 and 8](notes/three-branch-point-covers/heptagons-and-octagons/) characterizes the admissible data in every degree when both widths occur and the order-two and order-three branches each have a fixed point. The construction uses 31 starting diagrams and seven reusable pieces.
 - [Completion identities for reloids](notes/reloid-completions/) classifies Victor Porton’s five proposed identities. The first three fail and the last two hold for arbitrary types.
 - [Orbital graph polynomials](notes/orbital-graph-polynomials/) gives an independent 48-vertex certificate for a question of Melanie Gerling. The Omega Institute had already exhibited a counterexample on a connected star.
 
