@@ -2,6 +2,8 @@
 
 Peter Master with OpenAI Codex, November 28, 2026.
 
+The [uniform proof in dimensions eight, nine and ten](upper-bounds/) derives the finite inequality below from an inequality for all integer triples and gives the additional bounds $r_3(9)\le2050$ and $r_3(10)\le5569$.
+
 Let $r_3(d)$ be the largest size of a subset of $\mathbb F_3^d$ containing no three points on a line. We prove $r_3(8)\le 763$. A construction of Romera-Paredes and coauthors gives $r_3(8)\ge512$. The exact value remains open. [FunSearch, *Nature*](https://doi.org/10.1038/s41586-023-06924-6)
 
 The input from lower dimension is Thackeray’s bound $r_3(7)\le288$. Versluis previously obtained $r_3(8)\le771$ from the then available seven-dimensional bound of 291. Substitution of 288 in the Bierbrauer–Edel recursion already gives 764. We exclude this remaining endpoint by counting the cap points in the hyperplanes through its centroid. [Thackeray](https://arxiv.org/abs/2206.09804) · [Versluis, chapters 3 and 4](https://repository.tudelft.nl/record/uuid:6818b21f-038d-4700-afcd-e6dac79e7e82) · [Bierbrauer and Edel](https://doi.org/10.1002/jcd.10000)
