@@ -22,6 +22,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 - [Three-branch-point covers](notes/three-branch-point-covers/) gives transitive permutation witnesses for all 8,656 admissible triples of first two orders 2 and 3 in degrees 32 through 36, together with constructions in unbounded degree. Lean also verifies the complete degree-32 case.
 - [Connected covers with cusp widths 7 and 8](notes/three-branch-point-covers/heptagons-and-octagons/) characterizes the admissible data in every degree when both widths occur and the order-two and order-three branches each have a fixed point. The construction uses 31 starting diagrams and seven reusable pieces.
 - [Completion identities for reloids](notes/reloid-completions/) classifies Victor Porton’s five proposed identities. The first three fail and the last two hold for arbitrary types.
+- [Fair Hamiltonian paths in Cayley graphs](notes/fair-hamiltonian-paths/) constructs a finite multiset of directed Hamiltonian paths with equal coverage of every arc in a finite Dedekind group’s Cayley graph. A corollary gives equal edge coverage for conjugation-invariant, inverse-closed generating sets of finite nilpotent groups.
 - [Orbital graph polynomials](notes/orbital-graph-polynomials/) gives an independent 48-vertex certificate for a question of Melanie Gerling. The Omega Institute had already exhibited a counterexample on a connected star.
 
 ## Checking the Lean proofs
