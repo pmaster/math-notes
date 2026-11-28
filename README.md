@@ -19,6 +19,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [A lower bound for the Shannon capacity of the seven-cycle](notes/seven-cycle-shannon-capacity/) constructs an independent set in the 680th strong power and certifies a capacity greater than $3.25883902501314513$.
 - [The growth rate of square cuts](notes/square-cut-growth/) proves existence of the exponential growth constant for equal-area, equal-perimeter lattice cuts counted up to square symmetries.
 - [Three-branch-point covers](notes/three-branch-point-covers/) gives transitive permutation witnesses for all 8,656 admissible triples of first two orders 2 and 3 in degrees 32 through 36, together with constructions in unbounded degree. Lean also verifies the complete degree-32 case.
 - [Transitive triples with few short cycles](notes/three-branch-point-covers/asymptotic-transitive-triples.md) gives a uniform asymptotic count for three prescribed symmetric-group conjugacy classes. A bound on short cycles and a reciprocal-sum condition suffice.
