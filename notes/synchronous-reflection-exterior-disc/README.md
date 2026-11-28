@@ -4,6 +4,8 @@ Peter Master with OpenAI Codex, November 28, 2026.
 
 For every fixed pair of distinct starting points in the closed exterior of a disc, the distance between the synchronously reflected particles has strictly positive limit superior almost surely. This answers Problem 5(ii) on Burdzy's list affirmatively and Problem 2.6 of Burdzy, Chen and Jones negatively. The same conclusion holds for the exterior of every nondegenerate ellipse. [Burdzy, Problem 5(ii)](https://sites.math.washington.edu/~burdzy/open.pdf) · [Burdzy, Chen and Jones, Problem 2.6](https://arxiv.org/abs/math/0501486)
 
+In fact the separation has infinite limit superior and zero limit inferior almost surely for every such pair of starts. [Proof of both limits](Unbounded.md)
+
 ## A conformal martingale observation
 
 Let $M$ be a continuous complex local martingale starting at a deterministic $m\ne0$. Suppose its real and imaginary parts have the same quadratic variation $A_t$ and zero cross-variation. Then
@@ -12,9 +14,16 @@ $$
 $$
 Indeed, the time-change theorem for conformal local martingales gives $M_t=m+W_{A_t}$ with $W$ standard planar Brownian motion. One may enlarge the probability space to continue the Brownian motion past a finite terminal clock. Almost surely, the path of $W$ never visits the fixed point $-m$ at any finite time and its range is unbounded. On $A_\infty<\infty$, continuity gives $M_t\to m+W_{A_\infty}\ne0$. On $A_\infty=\infty$, continuity of the clock and $A_0=0$ give $\limsup |M_t|=\infty$. This argument applies also to clocks with flat intervals. [Pitman and Yor, sections on time changes and planar Brownian motion](https://www.stat.berkeley.edu/~aldous/205B/pitman_yor_guide_bm.pdf)
 
+There is also a proof of positive limit superior that avoids the time change. Fix $0<\varepsilon<|m|<R$, and stop $M$ on its first exit from the annulus $\varepsilon<|z|<R$. The harmonic function $\log(R/|z|)$ of the stopped process is a bounded martingale by Itô's formula. Up to time $t$ its expectation is $\log(R/|m|)$. On paths that exit at the inner circle by $t$ its value is $\log(R/\varepsilon)$, and it is nonnegative on all other paths. Letting $t$ increase gives
+$$
+\mathbb P(\text{hit }\varepsilon\text{ before }R)
+\le \frac{\log(R/|m|)}{\log(R/\varepsilon)} .
+$$
+A continuous path tending to zero stays strictly inside some integer radius $R>|m|$ for all time and hits every smaller inner circle. For each such $R$ the displayed bound tends to zero as $\varepsilon\downarrow0$. Taking the countable union over $R$ gives the claim.
+
 ## The disc
 
-Translation and Brownian scaling reduce the question to the closed exterior $E=\{z\in\mathbb C: |z|\ge1\}$. In the usual Skorokhod representation, both particles have the same standard planar Brownian driver $B$. Their finite-variation terms are in the radial direction and are supported on the unit circle.
+Translation and Brownian scaling reduce the question to the closed exterior $E=\{z\in\mathbb C: |z|\ge1\}$. In the usual Skorokhod representation, both particles have the same standard planar Brownian driver $B$. Their finite-variation terms are in the radial direction and are supported on the unit circle. In these smooth exterior domains, pathwise uniqueness for the Skorokhod problem makes each particle a nonanticipative function of its starting point and the common driver, so both are adapted to the driver’s filtration. [Lions and Sznitman (1984)](https://doi.org/10.1002/cpa.3160370408)
 
 Define
 $$
@@ -60,3 +69,5 @@ $$
 The same martingale observation and Lipschitz bound prove the almost sure assertion for the ellipse.
 
 Cranston and Le Jan proved that the exterior-disc particles never meet at finite time. Their exterior theorem leaves the long-time separation open. Burdzy, Chen and Jones computed a vanishing Lyapunov coefficient for the exteriors of discs and ellipses and explicitly posed the disc convergence question. [Cranston and Le Jan, section 2](https://www.numdam.org/item/AIHPB_1989__25_2_99_0/) · [Burdzy, Chen and Jones, section 2](https://arxiv.org/abs/math/0501486)
+
+Lean verifies the unit-disc coordinate’s harmonicity, injectivity, distance bound, normal derivative and covariance calculation, together with deterministic consequences of a continuous nondecreasing clock. Two further lemmas derive almost sure late separation from annular probability bounds, and arbitrarily late large Brownian excursions from the one-time Gaussian laws. The applications of Itô’s formula, the conformal martingale time change and the infinite-occupation argument are given in the written proofs. [Disc coordinate and time change](ExteriorCore.lean) · [Annular bound](AnnularSeparation.lean) · [Brownian excursions](BrownianExcursions.lean)
