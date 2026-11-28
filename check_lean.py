@@ -5,6 +5,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parent
 PROOFS = {
+    "BlaschkeBoundary": ("S_mo_490333", "disproof"),
     "GreedyCoprime": ("S_oeis_a400792", "solution"),
     "DivisorSums": ("S_oeis_a387724", "solution"),
     "DecimalRemainders": ("S_oeis_a284814", "solution"),

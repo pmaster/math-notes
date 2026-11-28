@@ -12,6 +12,10 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 - [Excursion angles outside discs and ellipses](notes/synchronous-reflection-exterior-disc/AngleMeasure.md) gives a direct derivation of Virág’s ellipse coefficient. Equality in the squared-sine bound characterizes ellipses among smooth simply connected obstacles.
 - [Shy couplings and deterministic maps](notes/rigid-shy-couplings/) constructs a stepped domain that admits a shy coupling of reflected Brownian motions, while every pair related by a measurable function of the current position approaches arbitrarily closely. The probabilistic argument is written out. Lean checks the auxiliary results identified in the note.
 
+## Complex analysis
+
+- [Taylor-interpolating Blaschke products at the boundary](notes/blaschke-taylor-boundary/) gives an explicit Schur function whose finite Blaschke interpolants have constant error two at a point on a unimodular arc. Lean verifies the counterexample with terminal phase fixed at $+1$.
+
 ## Number theory
 
 - [A greedy permutation defined by coprimality](notes/greedy-coprime-permutation/) proves that every positive integer occurs once in OEIS A400792.
