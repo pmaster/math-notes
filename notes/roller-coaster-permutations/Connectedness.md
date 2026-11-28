@@ -28,3 +28,5 @@ Now take the other maximizer, with the two endpoints swapped. Its first entry is
 Reversing positions and complementing the values preserves every subsequence run count under the corresponding bijection of subsequences. It takes a cut of sizes $k,n-k$ to one of sizes $n-k,k$. Hence the first block also has length at most two, giving $n\le4$.
 
 At $n=4$ both blocks must have length two, with endpoints $2,3$. This forces $2143$, whose inversion graph consists of two disjoint edges. Each of its four three-entry subsequences has two runs, and the full permutation has three. Their total, eleven, is the sum of the individual upper bounds and is therefore maximal.
+
+The full theorem and the four-entry exception were verified with Lean 4.33.1. [Formal proof and reproduction instructions](connectivity/)
