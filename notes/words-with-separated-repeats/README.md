@@ -14,3 +14,5 @@ $$
 $$
 
 The right side tends to zero. Multiplication by $(1+1/n)^n\to e$ proves the claim. The argument also gives the bound $\binom{m-1}{2}\,2(q-1)/q^4$ for a word of length $m\ge2$ on any alphabet of $q\ge1$ consecutive integers. [Direct count of the first six cases](check.py)
+
+The [Lean 4.33.1 proof](Proof.lean) verifies the limit for the actual number of words in the [source statement](Statement.lean). The kernel audit reports only propext, Classical.choice and Quot.sound. The injection in Lean retains the two repeat positions, their orientation, and the other n-3 letters.
