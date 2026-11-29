@@ -6,7 +6,7 @@ Let $T(n,k)$ count the ordered compositions of $n$ in which the smallest part oc
 
 $$T(n,k)\sim\frac{n^k\phi^{n-2k-1}}{5^{(k+1)/2} k!}.$$
 
-This proves the general conjecture of Václav Kotěšovec (2014). The source records the first ten columns as established. John Tyler Rascoe gave a bivariate generating function in 2024. We count the all-column assertion once. [A238342](https://oeis.org/A238342) · [Column ten](https://oeis.org/A241870)
+This proves the general conjecture of Václav Kotěšovec (2014). The source records the first ten columns as established. Arnold Knopfmacher and Augustine O. Munagi derived the bivariate generating function and studied the mean number of smallest parts in section 3.2 of their 2013 paper. John Tyler Rascoe recorded a bivariate formula on the sequence entry in 2024. Here we extract the leading coefficient asymptotic for every fixed positive multiplicity. [Smallest Parts in Compositions](https://doi.org/10.1007/978-3-642-30979-3_11) · [A238342](https://oeis.org/A238342) · [Column ten](https://oeis.org/A241870)
 
 For minimum $m$, split the composition at its $k$ copies of $m$. Each of the $k+1$ gaps is an arbitrary ordered string of parts greater than $m$. Thus the ordinary generating function for the fixed column is
 
