@@ -26,6 +26,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [A generating function for fixed rows of reduced Kronecker coefficients](notes/kronecker-row/)
 - [Counting odd stacks in secondary structures](notes/odd-stacks/)
 - [The recurrence for the binomial Motzkin sum A344502](notes/motzkin-binomial/)
 - [The four-term Ulam sequence has period 73 in its gaps](notes/four-term-ulam/)
