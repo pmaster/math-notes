@@ -1,0 +1,19 @@
+# The two-cycle of the composition transform
+
+Peter Master with OpenAI Codex, November 28, 2026.
+
+Gary Adamson proposed two sequences that count ordered compositions into each other's values. **No continuation of the printed tables can satisfy both identities.** The sixteenth term of A224342 is 5,604, whereas the composition rule forces 5,603. There is a unique corrected nonconstant two-cycle. Every seed containing at least two distinct positive integers converges to it, up to phase, coordinate by coordinate. A singleton seed instead reaches the constant-one sequence. A seed with no positive integer reaches the zero sequence. This also refutes the claimed convergence from the displayed seed $(1,0,0,\ldots)$. [A224341](https://oeis.org/A224341) · [A224342](https://oeis.org/A224342)
+
+For a set $S$ of allowed positive integers, let $c_S(n)$ count ordered compositions of $n$ using parts in $S$. Then $c_S(0)=1$ and $c_S(n)=\sum_{j\in S,\,j\le n} c_S(n-j)$ for $n>0$. The next allowed set is $F(S)=\{c_S(n):n\ge1,\ c_S(n)>0\}$. Only positive integer parts can be used. If initial values are first replaced by their absolute values, apply the criterion to the resulting set of positive integers.
+
+**Entering the common basin.** If $S$ contains at least two distinct integers $a,b$, its smallest member has exactly one composition and $a+b$ has at least the two compositions $(a,b)$ and $(b,a)$. Thus $F(S)$ contains 1 and some larger integer. For a set containing 1 whose second smallest member is $r$, the count at $r$ is exactly two, from the single part $r$ and the string of ones. Consequently $F^2(S)$ contains both 1 and 2, and all subsequent iterates do too. An empty $S$ stays empty. For $S=\{r\}$ the only nonzero counts equal one, so $F(S)=\{1\}$.
+
+**The two phases.** Suppose $1,2\in S$. Then $c_S(1)=1$, $c_S(2)=2$ and $c_S(3)=3+\mathbf1_{3\in S}$. For $n\ge4$ we have $c_S(n)\ge F_{n+1}>n$, by allowing just ones and twos, where $F_j$ are the Fibonacci numbers with $F_1=F_2=1$. Thus $3\in F(S)$ if and only if $3\notin S$. For each $m\ge4$, to decide if $m\in F(S)$ we need only test counts $c_S(n)$ for $n<m$. Hence this decision is a function of $S\cap[1,m-1]$ alone.
+
+Prescribe one phase to have 3 and the other to lack 3. The membership rules now determine each larger $m$ uniquely in both phases, by simultaneous induction. The resulting infinite sets map to each other because the rule has been enforced at every positive integer. Conversely, once 1 and 2 are present in an orbit, its memberships through 3 immediately agree with the corresponding phase. If its memberships through $m-1$ thereafter agree with the alternating pair, then one iterate later its membership through $m$ does too. This proves attraction, uniqueness and the absence of other nonconstant cycles. For a fixed size $n$, the composition count depends only on memberships through $n$, so the same convergence holds for the actual sequences of counts.
+
+**The first discrepancy in the tables.** The phase containing 3 gives composition counts $1,2,4,7,13,25,46,86,\ldots$. Counts from the other phase begin $1,2,3,6,10,18,32,57,\ldots$. If the two tables were reciprocal, counts in the first table could never decrease, since 1 occurs in the second table and appending it injects the compositions of $n$ into those of $n+1$. The printed sixth term of the first table is already 25. Its only possible allowed parts up to 16 are therefore $1,2,4,7,13$. The coefficients through degree sixteen of $1/(1-x-x^2-x^4-x^7-x^{13})$ are
+
+$$1,1,2,3,6,10,18,32,57,101,179,318,564,1002,1778,3157,5603.$$
+
+The leading 1 is the empty composition. An independent check enumerates all $2^{15}$ cuts of sixteen ones. Positions 16 through 20 of the corrected second sequence are $5603,9947,17656,31342,55635$. [Finite checks](check.py) · [Lean proofs](Proof.lean)
