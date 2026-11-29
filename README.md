@@ -26,6 +26,9 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [An in-place coefficient algorithm for a rational basis](notes/rational-basis-algorithm/)
+- [An in-place algorithm for labeled series-reduced mobiles](notes/series-reduced-mobile-algorithm/)
+- [The starting index of Mathar's recurrence for A239230](notes/oeis-a239230/)
 - [Matroid basis weights in cyclic groups of order $4q$](notes/matroid-basis-weights/) proves the Schrijver–Seymour stabilizer bound for every odd prime $q$ and every finite matroid.
 - [Two questions on roller coaster permutations](notes/roller-coaster-permutations/) characterizes the maximizers after one deletion and proves the successive all-subsequence maxima have ratio tending to two.
 - [Finite tests for matroid basis weights](notes/matroid-basis-weights/finite-tests/) bounds the rank and corank of a counterexample minor by $k(k+1)/2$ for $k$ attainable sums. It also gives a decision procedure over all abelian groups for any fixed number of label classes.
