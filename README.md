@@ -27,6 +27,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [Minimal recurrence orders for banded derangements](notes/banded-derangements/)
 - [Revealing one digit to determine $n$ others](notes/magician-digit-protocol/) gives a protocol for every base $b\le 2n$ and proves that, when $n=1$, only base two works.
 - [A generating function for fixed rows of reduced Kronecker coefficients](notes/kronecker-row/)
 - [Counting odd stacks in secondary structures](notes/odd-stacks/)

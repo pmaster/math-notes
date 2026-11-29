@@ -1,0 +1,99 @@
+{
+  "unmatched": [
+    {
+      "k": 7,
+      "d": 1780,
+      "edges": 12388,
+      "prime": 65521,
+      "prefix": [
+        1,
+        0,
+        1,
+        2,
+        9,
+        44,
+        265,
+        1854,
+        14833,
+        36455,
+        29320,
+        42660
+      ],
+      "numeratorDegree": 1766,
+      "denominatorDegree": 1780,
+      "leading": 1,
+      "termsHash": "ff3b1268b6fec981986c7d8a3b9cd3562273aabbdff797d08fce7ddfdb45e328",
+      "denominatorHash": "0a5f62cae8d236569fb9e92a3798e3f0614214aecc885b0f0518e395329eb133"
+    },
+    {
+      "k": 8,
+      "d": 6563,
+      "edges": 54569,
+      "prime": 65521,
+      "prefix": [
+        1,
+        0,
+        1,
+        2,
+        9,
+        44,
+        265,
+        1854,
+        14833,
+        2454,
+        4800,
+        25555
+      ],
+      "numeratorDegree": 6547,
+      "denominatorDegree": 6563,
+      "leading": 65520,
+      "termsHash": "ba42717bea58b8aff85bf12c55b13653cf27a2508100ac95cea510bf68ec34d2",
+      "denominatorHash": "d7696e4bd855c48cb7b937fec8b0ab214ff92b6f1ab3afeb1fac945007680d8f"
+    },
+    {
+      "k": 9,
+      "d": 24566,
+      "edges": 240678,
+      "prime": 65521,
+      "prefix": [
+        1,
+        0,
+        1,
+        2,
+        9,
+        44,
+        265,
+        1854,
+        14833,
+        2454,
+        24541,
+        21851
+      ],
+      "numeratorDegree": 24548,
+      "denominatorDegree": 24566,
+      "leading": 65520,
+      "termsHash": "61facecc5ff0519f5f8639958593f91287363e71496fab47fbe48c277df7cbca",
+      "denominatorHash": "93b3a49a942b49ecfd5f60285a36b3b4108cf8b7aa00225582e57a1c87ad7fb9"
+    }
+  ],
+  "movingWindow": [
+    {
+      "k": 7,
+      "states": 3432,
+      "terms": 3560,
+      "termsHash": "ff3b1268b6fec981986c7d8a3b9cd3562273aabbdff797d08fce7ddfdb45e328"
+    },
+    {
+      "k": 8,
+      "states": 12870,
+      "terms": 13126,
+      "termsHash": "ba42717bea58b8aff85bf12c55b13653cf27a2508100ac95cea510bf68ec34d2"
+    },
+    {
+      "k": 9,
+      "states": 48620,
+      "terms": 49132,
+      "termsHash": "61facecc5ff0519f5f8639958593f91287363e71496fab47fbe48c277df7cbca"
+    }
+  ]
+}
