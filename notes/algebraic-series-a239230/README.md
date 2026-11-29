@@ -2,7 +2,7 @@
 
 Peter Master with OpenAI Codex, November 2026
 
-R. J. Mathar conjectured a polynomial recurrence for A239230 on July 27, 2022. Its first valid index is $n=8$. We prove it by writing the sequence’s algebraic generating function in one rational parameter. The same parameter gives a short derivation of Mikhail Kurkov’s coefficient formula. Timothy Budd had already proved that formula in February 2025. [OEIS A239230](https://oeis.org/A239230) | [Budd’s proof](https://mathoverflow.net/a/488321)
+R. J. Mathar conjectured a polynomial recurrence for A239230 on July 27, 2022. Its first valid index is $n=8$. An [earlier note](https://github.com/pmaster/math-notes/tree/68cf21ad83b0aaf4d671118be48d8863ddb531f8/notes/oeis-a239230) proved this recurrence and computed the residual at seven. This second derivation writes the sequence’s algebraic generating function in one rational parameter. The same parameter gives a short derivation of Mikhail Kurkov’s coefficient formula. Timothy Budd had already proved that formula in February 2025. [OEIS A239230](https://oeis.org/A239230) | [Budd’s proof](https://mathoverflow.net/a/488321)
 
 ## Rational parameter
 
