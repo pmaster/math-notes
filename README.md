@@ -27,6 +27,8 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [Four finite array counts](notes/four-array-counts/) proves the Hardin and Barker formulas for nine-letter sliding medians, three overlapping six-cell windows, distance-two colorings and connected four-color rectangles.
+
 - [Two recurrences for Kimberling’s lattice paths](notes/kimberling-walk-recurrences/)
 - [Minimal recurrence orders for banded derangements](notes/banded-derangements/)
 - [Revealing one digit to determine $n$ others](notes/magician-digit-protocol/) gives a protocol for every base $b\le 2n$ and proves that, when $n=1$, only base two works.
