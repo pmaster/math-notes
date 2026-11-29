@@ -24,3 +24,4 @@ Differentiating $2A+\log(1-A)=x$ shows $A'=f(A)$. For every formal series $H$ th
 
 The inverse-derivative principle used in the last paragraph also appears in Diego Dominici's nested-derivative formula. The first two paragraphs identify the particular finite accumulator in the question with that differential operation. [Dominici, Theorem 4.1](https://arxiv.org/abs/math/0501052).
 
+[The complete Lean proof](Proof.lean) verifies the coefficient identity in Lean 4.33.1 with Mathlib.

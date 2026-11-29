@@ -25,3 +25,4 @@ $$
 $$
 After $N$ substitutions the remaining term is divisible by $x^{N+1}$, which justifies this identity in formal power series. Since $F_0=1/(1-x)$, the left side is $1/(1-x)$. Each basis series $x^n\prod_{i=1}^n w_i$ has leading term $x^n$, so coefficients in this basis are unique. Thus $d_{n-1}=a_n$ for every $n\ge1$. The initially recorded value is $d_0=1$, as in the finite program.
 
+[The complete Lean proof](Proof.lean) verifies the coefficient identity in Lean 4.33.1 with Mathlib.
