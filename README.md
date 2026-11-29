@@ -26,6 +26,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [The four-term Ulam sequence has period 73 in its gaps](notes/four-term-ulam/)
 - [An in-place coefficient algorithm for a rational basis](notes/rational-basis-algorithm/)
 - [An in-place algorithm for labeled series-reduced mobiles](notes/series-reduced-mobile-algorithm/)
 - [The starting index of Mathar's recurrence for A239230](notes/oeis-a239230/)
