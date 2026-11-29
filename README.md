@@ -27,6 +27,8 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [Distinct third differences of six bounded integers](notes/third-differences-six/) derives the generating function of OEIS A228262 from a graded affine monoid.
+- [Repeated letters in a growing alphabet](notes/words-with-separated-repeats/) proves the asymptotic formula in OEIS A269487 by bounding the probability of two conflicting repetitions.
 - [A perimeter identity for the radius of gyration of lattice rectangles](notes/rectangle-gyration/)
 - [Two generating functions and two counterexamples for bottleneck-Monge matrices](notes/bottleneck-monge/)
 - [The generating function for four-leaf mobiles](notes/four-leaf-mobiles/)
