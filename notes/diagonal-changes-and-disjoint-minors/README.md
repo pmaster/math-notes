@@ -50,4 +50,10 @@ $$
 
 This gives \(\operatorname{rank}T\le n+r\) as claimed.
 
-The accompanying Python program checks the binary inequality directly by changing every diagonal and testing every balanced row set on each input matrix.
+### Related work and checks
+
+Fiedler and Markham proved a rank-preserving diagonal completion theorem under the stronger hypothesis that every disjoint minor of order \(r\) is nonsingular, where \(r\) is the off-diagonal rank. They assume \(N\ge 3r\) and exclude \((N,r)=(3,1)\). Helfgott's question allows singular disjoint minors of order \(r\). [Fiedler and Markham (1987)](https://doi.org/10.1016/0024-3795(87)90207-2) · [R. von Randow's review, with the hypotheses](https://zbmath.org/0607.15002)
+
+For symmetric matrices over a prime-power residue ring, Lee proved a related bound. If the matrix retains rank at least \(s\ge6\) under every diagonal change, his lemma gives a disjoint square submatrix of rank at least \(s/4\). [Lee, *Quadratic polynomials of small modulus cannot represent OR*, Lemma 4.5](https://arxiv.org/pdf/1509.08896#page=9)
+
+The accompanying Python program checks the binary inequality directly by changing every diagonal and testing every balanced row set on each input matrix. The Lean file verifies the final integer inequalities, taking the two dimension estimates and the matroid matching formula as hypotheses. The linear algebra behind those hypotheses is proved above.
