@@ -27,6 +27,8 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [Two generating functions and two counterexamples for bottleneck-Monge matrices](notes/bottleneck-monge/)
+- [The generating function for four-leaf mobiles](notes/four-leaf-mobiles/)
 - [Four finite array counts](notes/four-array-counts/) proves the Hardin and Barker formulas for nine-letter sliding medians, three overlapping six-cell windows, distance-two colorings and connected four-color rectangles.
 
 - [Two recurrences for Kimberling’s lattice paths](notes/kimberling-walk-recurrences/)
