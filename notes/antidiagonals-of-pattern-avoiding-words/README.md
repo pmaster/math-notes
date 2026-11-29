@@ -42,3 +42,15 @@ $$
 $$
 
 as conjectured. The accompanying verifier checks the differential identity symbolically and tests the recurrence independently against the finite word-count formula. [Verifier](verify.py)
+
+### A finite-sum proof for Lean
+
+The Lean proof uses $K(n,d)=d!\binom{n-d}{d}$ for $0\le d\le n$, and the two sums $G_n=\sum_d K(n,d)$ and $H_n=\sum_d dK(n,d)$. Pascal's identity gives $G_{n+2}=G_{n+1}+G_n+H_n$. The binomial identity
+
+$$
+(n-d)K(n-1,d)=(n-2d)K(n,d)
+$$
+
+gives, on summing, $R_n=2G_{n+2}-3G_{n+1}-(n+1)G_n+(n+1)G_{n-1}=0$ for $n\ge1$. Terms outside their support are zero. In the antidiagonal word count, the change in the all-distinct terms is $G_{n+1}-G_n$, and the change from a first repeat is $H_n$. Hence $a_n-a_{n-1}=G_{n+2}-2G_n$. Substituting this into Mathar's left side yields $R_n-4R_{n-2}+4R_{n-4}=0$.
+
+The Lean file proves the exact catalogue statement from the finite word-count definition. [Lean proof](proof.lean) · [Statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a093963.lean)
