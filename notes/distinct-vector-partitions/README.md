@@ -4,6 +4,8 @@ Peter Master with OpenAI Codex, November 28, 2026.
 
 A distinct vector partition of $(n,n)$ is a finite set of nonzero pairs of nonnegative integers whose componentwise sum is $(n,n)$. For any fixed finite set $F$ of allowed part types, the fraction of these partitions avoiding all of $F$ tends to $2^{-|F|}$. Taking $F=\{(1,0),(0,1)\}$ proves the factor $1/4$ conjectured by Václav Kotěšovec in September 2026. [A398329](https://oeis.org/A398329) · [A219554](https://oeis.org/A219554)
 
+A second proof uses finite Bernoulli products and exchangeability to obtain the full joint law for any fixed set of parts. [Elementary finite-deletion proof](ExchangeablePairs.md)
+
 ### An independent model
 
 Let $\mathcal S=\mathbb Z_{\ge0}^2\setminus\{(0,0)\}$. Write $|v|_1=i+j$ for $v=(i,j)$. Independently include each $v\in\mathcal S$ with probability
