@@ -46,14 +46,15 @@ def six_hurwitz(discriminant):
 
 
 def represented_through(limit):
-    values = set()
+    counts = [0] * (limit + 1)
     for x in range(1, isqrt(limit // 3) + 1):
         y = x
         while y*y + 2*x*y <= limit:
             for z in range(y, (limit - x*y) // (x + y) + 1):
-                values.add(x*y + x*z + y*z)
+                permutations = 1 if x == z else 3 if x == y or y == z else 6
+                counts[x*y + x*z + y*z] += permutations
             y += 1
-    return values
+    return counts
 
 
 def check(limit=1000):
@@ -84,8 +85,10 @@ def check(limit=1000):
             magnitude = 16 * six_hurwitz(n) + 2 * r3[n//4]
         six_alpha = magnitude if n % 2 else -magnitude
         assert 24 * sums[n] == 12 * divisors[n] + six_alpha
-        assert (six_hurwitz(4*n) > 3*divisors[n]) == (n in representations)
-        assert (sums[n] == 0) == (n not in {1, 4} and n not in representations)
+        assert six_hurwitz(4*n) - 3*divisors[n] == 2*representations[n]
+        if n % 4 == 2:
+            assert -3*sums[n] == representations[n]
+        assert (sums[n] == 0) == (n not in {1, 4} and representations[n] == 0)
     zeros = [n for n in range(1, limit+1) if sums[n] == 0]
     print(f"All identities agree for 1 through {limit}. Zeros: {zeros}")
 

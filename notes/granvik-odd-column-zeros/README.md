@@ -72,6 +72,8 @@ $$
 
 Conversely, order any positive representing triple as $x\le y\le z$. The form $[x+y,2x,x+z]$ is reduced, has nonzero middle coefficient, and has discriminant $-4n$. This proves the criterion, including the boundary cases.
 
+Mordell's representation formula gives its quantitative version. Let $R(n)$ count ordered positive triples with $xy+yz+zx=n$. If triples with one zero receive half weight, the count becomes $3H(4n)$. The triples with a zero contribute $3\tau(n)/2$, so $R(n)=3(H(4n)-\tau(n)/2)$. In particular, for $n\equiv2\pmod4$, the next section gives the exact value $S(n)=-R(n)/3$. [O'Sullivan, Corollary 5.3](https://fsw01.bcc.cuny.edu/cormac.osullivan/Research/topographs-revised.pdf)
+
 ### 3. The zero set
 
 Bringmann and Lovejoy express $\bar\alpha$ in terms of $H$ and the number $r_3(t)$ of ordered signed representations of $t$ by three squares. For odd $n$ their formulas give $\bar\alpha(n)\ge0$, so $S(n)>0$. For $n\equiv2\pmod4$, they give $\bar\alpha(n)=-4H(4n)$. Thus $S(n)=\tau(n)/2-H(4n)$, and the criterion above applies. [Bringmann and Lovejoy, Corollary 1.2(i)](https://arxiv.org/pdf/0712.0631)
