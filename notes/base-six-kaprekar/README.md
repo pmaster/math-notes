@@ -12,6 +12,8 @@ $$
 
 Joseph Myers introduced this counting sequence. Chai Wah Wu conjectured its generating function and recurrence in April 2024. Anthony Kay and Katrina Downes-Ward later listed families of base-six fixed points and counted the members of each family. Section 4.1 of their paper leaves open whether the list is exhaustive. Here we prove exhaustiveness by reducing it to 554 explicit linear-arithmetic claims, each covering arbitrary digit multiplicities. [OEIS A165066](https://oeis.org/A165066) · [Kay and Downes-Ward, §4](https://arxiv.org/html/2408.12257v1#S4)
 
+The complete Lean proof starts with the integer operation on sorted base-six digits. It proves both the recurrence and the generating function from that definition, including the correspondence with the digit-count families and their enumeration. Run `lake env lean notes/base-six-kaprekar/Proof.lean` in this repository to check it. [Complete Lean proof](Proof.lean)
+
 ## The fixed digit counts
 
 Write $h_j$ for the number of copies of digit $j$. The nonzero fixed points are in bijection with the following disjoint families of vectors $(h_0,\ldots,h_5)$. All parameters are integers.
