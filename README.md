@@ -27,6 +27,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [Exactly one marked point in a 132-avoiding permutation](notes/one-marked-point/)
 - [Color changes in a staircase](notes/staircase-color-changes/) classifies the edge cuts in three-color triangular arrays and proves the formulas in OEIS A194772.
 - [Isoscent sequences with three and four ascents](notes/isoscent-ascent-counts/)
 - [Distinct third differences of six bounded integers](notes/third-differences-six/) derives the generating function of OEIS A228262 from a graded affine monoid.
