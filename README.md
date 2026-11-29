@@ -26,6 +26,8 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [Counting odd stacks in secondary structures](notes/odd-stacks/)
+- [The recurrence for the binomial Motzkin sum A344502](notes/motzkin-binomial/)
 - [The four-term Ulam sequence has period 73 in its gaps](notes/four-term-ulam/)
 - [An in-place coefficient algorithm for a rational basis](notes/rational-basis-algorithm/)
 - [An in-place algorithm for labeled series-reduced mobiles](notes/series-reduced-mobile-algorithm/)
