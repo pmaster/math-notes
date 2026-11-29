@@ -92,3 +92,5 @@ Every odd $n\ge3$ is represented by $(1,1,(n-1)/2)$. Every $4m\ge8$ is represent
 If one keeps the printed upper limit $\lfloor n/2\rfloor$ in the odd-column sum, the value on an odd row changes to $S(n)-n$, since $T(n,n)=n$. This alternate sequence also has finitely many zeros. Indeed, the class number bounds in the remarks following Bringmann and Lovejoy's Corollary 1.2 give $\lvert\bar\alpha(n)\rvert\ll_\epsilon n^{1/2+\epsilon}$. Together with $\tau(n)\ll_\epsilon n^\epsilon$, this gives $S(n)=o(n)$. The even rows are unchanged. [Bringmann and Lovejoy](https://arxiv.org/pdf/0712.0631)
 
 Run `python check.py` to compare the column sums, independently enumerated reduced forms and positive triples through $n=1000$. The script also checks the original recurrence without differencing through $n=34$.
+
+[ReducedForms.lean](ReducedForms.lean) proves the correspondence between positive triples and off-diagonal reduced witnesses, as well as the representation assertions for the odd and divisible-by-four cases, in Lean 4.33.1. Sections 1 and 3 use the published partition and class number theorems cited above.
