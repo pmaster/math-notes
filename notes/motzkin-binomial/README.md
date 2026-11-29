@@ -39,3 +39,5 @@ $$\sum_{j=0}^4 x^jP_j(\theta+j)A=47988-225302x.$$
 
 All five source polynomials are transcribed in [verify.py](verify.py). It checks the identity in $\mathbb Q(y)$, using $\theta=(x/(dx/dy))\,d/dy$ three times and clearing denominators. The coefficient of $x^n$ on the left is exactly the conjectured recurrence residual for $n\ge4$. The polynomial on the right has degree one. Run the check with Python and SymPy.
 
+The [complete Lean proof](Proof.lean) starts from the factorial double sum and derives $a_n=[y^n](1-y^2)((1+y)(1+y+y^2))^n$. It proves the recurrence by an explicit polynomial identity and coefficient extraction. The file compiles with Lean 4.33.1 and Mathlib.
+
