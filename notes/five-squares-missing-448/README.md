@@ -1,5 +1,7 @@
 # The first missing multiplicity for five squares is 448
 
+Peter Master with OpenAI Codex, November 2026.
+
 Let $R_k(n)$ count the nondecreasing $k$-tuples of nonnegative integers whose squares sum to $n$. Every multiplicity from 1 through 447 occurs among the values of $R_5$, and 448 never occurs. Robert Israel conjectured the omission in 2017 in Robert Price's sequence [A295159](https://oeis.org/A295159). The counts themselves form [A000174](https://oeis.org/A000174).
 
 ## A bound for all large integers
