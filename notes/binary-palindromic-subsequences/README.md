@@ -14,9 +14,11 @@ $$
 \sum_{n\ge0}a(n)x^n=\frac{x+x^2+x^3+x^4}{(1-x)(1-x^2-x^4)} .
 $$
 
-The first terms are $0,1,2,4,6,9,12,17,22,30,38$. The discrepancy with the published prefix at lengths three and four was already visible in Table 1 of Mahalingam and Pandoh (2021). At length four, for instance, the word $0110$ contains $00$ as well as the five palindromes listed in the OEIS example. The maximum over words with an unrestricted number of letters is a different extremal problem. [OEIS A306473](https://oeis.org/A306473) · [Mahalingam and Pandoh, Table 1 and Proposition 4.17](https://arxiv.org/abs/2108.02729) · [Unrestricted-alphabet result](https://www.trureturing.org/research/mahalingam-pandoh-2021-scattered-palindrome-maximum/)
+The first terms are $0,1,2,4,6,9,12,17,22,30,38$. Mahalingam and Pandoh (2021) published every binary maximum from length two through ten in Table 4. Their Tables 1 and 2 give words attaining the maxima at lengths three through six. At length four, for instance, the word $0110$ contains $00$ as well as the five palindromes listed in the OEIS example. Proposition 4.17 gives an upper bound of 18 at length seven, where Table 4 records 17. The result proved below is the exact maximum for every length over a fixed binary alphabet. [OEIS A306473](https://oeis.org/A306473) · [Mahalingam and Pandoh, Tables 1, 2 and 4 and Proposition 4.17](https://arxiv.org/pdf/2108.02729) · [Unrestricted-alphabet result](https://www.trureturing.org/research/mahalingam-pandoh-2021-scattered-palindrome-maximum/)
 
 ### Counting by the outer letter
+
+The prior unrestricted-alphabet proof uses the decomposition by outer letters and a convexity bound for the gaps between endpoints. We use those ideas with two letters and give binary words attaining the sharper bound at every length. [Earlier formal proof](https://github.com/the-omega-institute/trureturing/blob/7dad046f132db52731f2b074f9f1979c6592244e/D5/S1/Words/Palindromes/ScatteredPalindromeMaximum.lean)
 
 Let $P(w)$ include the empty palindrome. For each letter $c$ occurring in $w$, there is the singleton $c$. If $c$ occurs at least twice, the longer palindromes starting with $c$ are exactly the strings $cvc$ where $v$ is any palindrome in the substring strictly between the first and last $c$. Every occurrence can move its outer letters to these two extremes. Different $v$ give different strings. This partitions all palindromes.
 

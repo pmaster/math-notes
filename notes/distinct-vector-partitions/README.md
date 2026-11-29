@@ -14,7 +14,7 @@ $$
 
 The set is finite almost surely since $\sum_v p_v<\infty$. Its total vector is $X$. Conditional on $X=(n,n)$, every partition has the same probability. Indeed, the odds for including a specified part are $e^{-t|v|_1}$ and their product on this event is $e^{-2tn}$.
 
-Choose $t=t_n$ so that $\mathbb E X=(n,n)$. Symmetry makes the two mean coordinates equal. Each decreases continuously and strictly from infinity to zero as $t$ runs from zero to infinity. This follows by termwise monotonicity, convergence on closed subintervals of $t>0$, and summing any finite square of indices as $t\downarrow0$. Thus $t_n$ exists and tends to zero.
+For each $n\ge 1$ choose $t=t_n$ so that $\mathbb E X=(n,n)$. Symmetry makes the two mean coordinates equal. Each decreases continuously and strictly from infinity to zero as $t$ runs from zero to infinity. This follows by termwise monotonicity, convergence on closed subintervals of $t>0$, and summing any finite square of indices as $t\downarrow0$. Thus $t_n$ exists and tends to zero.
 
 Let $X_F$ omit the variables indexed by $F$. We prove
 
