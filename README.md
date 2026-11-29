@@ -19,6 +19,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Number theory
 
+- [Digits in palindromic prime pairs](notes/palindromic-prime-pairs/) proves the two digit restrictions in Mathphile's question and reduces the open finiteness question to a four-digit alphabet.
 - [A greedy permutation defined by coprimality](notes/greedy-coprime-permutation/) proves that every positive integer occurs once in OEIS A400792.
 - [The unique nondeficient term in A387724](notes/prime-power-divisor-sums/) identifies 6 and proves a strict shifted-divisor-sum inequality for every other term.
 - [Decimal remainder numbers](notes/decimal-remainder-numbers/) proves that OEIS A284814 vanishes from index 15 onward.
@@ -26,6 +27,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [Revealing one digit to determine $n$ others](notes/magician-digit-protocol/) gives a protocol for every base $b\le 2n$ and proves that, when $n=1$, only base two works.
 - [A generating function for fixed rows of reduced Kronecker coefficients](notes/kronecker-row/)
 - [Counting odd stacks in secondary structures](notes/odd-stacks/)
 - [The recurrence for the binomial Motzkin sum A344502](notes/motzkin-binomial/)
