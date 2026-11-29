@@ -27,6 +27,7 @@ Research by Peter Master with OpenAI Codex. The notes link to the original quest
 
 ## Combinatorics, geometry and topology
 
+- [Fixed points of the base-six Kaprekar map](notes/base-six-kaprekar/)
 - [Exactly one marked point in a 132-avoiding permutation](notes/one-marked-point/)
 - [Color changes in a staircase](notes/staircase-color-changes/) classifies the edge cuts in three-color triangular arrays and proves the formulas in OEIS A194772.
 - [Isoscent sequences with three and four ascents](notes/isoscent-ascent-counts/)
