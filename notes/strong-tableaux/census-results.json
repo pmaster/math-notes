@@ -1,0 +1,109 @@
+[
+  {
+    "order": 0,
+    "eligible": 1,
+    "strict": 0,
+    "tested_shapes": 1,
+    "all_shapes": 1
+  },
+  {
+    "order": 1,
+    "catalog_input_sha256": "f4a8ae8e74ddfb896a256de4e3099911dcaa6a9302591713898069b0bcd6e3d7",
+    "posets_read": 1,
+    "eligible": 1,
+    "strict": 0,
+    "tested_shapes": 1,
+    "all_shapes": 1,
+    "wall_seconds": 0.22
+  },
+  {
+    "order": 2,
+    "catalog_input_sha256": "f7780ad4c5abafa18bd272b2a8d646300aa8941b35d5b14a1ec97b820f9c99b8",
+    "posets_read": 2,
+    "eligible": 2,
+    "strict": 0,
+    "tested_shapes": 3,
+    "all_shapes": 4,
+    "wall_seconds": 0.23
+  },
+  {
+    "order": 3,
+    "catalog_input_sha256": "ba0f73a9003f831e7bc98e4398af635a9f14898cc285566f9d3973559b5ab667",
+    "posets_read": 5,
+    "eligible": 5,
+    "strict": 1,
+    "tested_shapes": 10,
+    "all_shapes": 15,
+    "wall_seconds": 0.25
+  },
+  {
+    "order": 4,
+    "catalog_input_sha256": "8e3a88a02d3b8253e1f71d04abfcdfed0399aaf4d8edba54e96b3bc87215a95b",
+    "posets_read": 16,
+    "eligible": 15,
+    "strict": 7,
+    "tested_shapes": 50,
+    "all_shapes": 75,
+    "wall_seconds": 0.23
+  },
+  {
+    "order": 5,
+    "catalog_input_sha256": "02b9a2d8249cd2eb8102673e0a5c52eb92a00c7ad6e1e538c0f7adfd72bc8792",
+    "posets_read": 63,
+    "eligible": 49,
+    "strict": 47,
+    "tested_shapes": 210,
+    "all_shapes": 343,
+    "wall_seconds": 0.24
+  },
+  {
+    "order": 6,
+    "catalog_input_sha256": "2eb186bd87f397d2a4b43d328bda161b231bfbcde8789f9cac9186c1c878396a",
+    "posets_read": 318,
+    "eligible": 173,
+    "strict": 263,
+    "tested_shapes": 1143,
+    "all_shapes": 1903,
+    "wall_seconds": 0.41
+  },
+  {
+    "order": 7,
+    "catalog_input_sha256": "448ff62d042946b2ebc7158bc23cca9928debbde2ff74073f5e126a2a76e298a",
+    "posets_read": 2045,
+    "eligible": 639,
+    "strict": 1456,
+    "tested_shapes": 5283,
+    "all_shapes": 9585,
+    "wall_seconds": 1.78
+  },
+  {
+    "order": 8,
+    "catalog_input_sha256": "2f84d1e3c0452ab7c18181fa829cabd42bde15220c581d3c1cd6546a08f61818",
+    "posets_read": 16999,
+    "eligible": 2469,
+    "strict": 7887,
+    "tested_shapes": 28489,
+    "all_shapes": 54318,
+    "wall_seconds": 19.12
+  },
+  {
+    "order": 9,
+    "catalog_input_sha256": "a5712fa25b616d7bf0bce06a4a209237d13425a245685a437c96dc00045ec767",
+    "posets_read": 183231,
+    "eligible": 9997,
+    "strict": 42891,
+    "tested_shapes": 144247,
+    "all_shapes": 299910,
+    "wall_seconds": 92.31
+  },
+  {
+    "order": 10,
+    "catalog_input_sha256": "95ff8dddd997b35d5a37c713ded78f468bdacb288120565fac94d7c3eb455652",
+    "posets_read": 2567284,
+    "eligible": 43109,
+    "strict": 235721,
+    "tested_shapes": 787802,
+    "all_shapes": 1810578,
+    "wall_seconds": 718.06
+  }
+]
