@@ -1,0 +1,87 @@
+{
+  "pattern_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "independence_number": 2,
+  "edges_outside_triangles": [
+    [
+      1,
+      2
+    ]
+  ],
+  "exact_tests": [
+    {
+      "batches": 2,
+      "fibers_per_batch": 2,
+      "groups": 12,
+      "vertices": 72,
+      "base_edges": 564,
+      "base_contains_F": false,
+      "closed_cross_group_nonedges": 1980,
+      "closed_local_nonedges": 0,
+      "unclosed_local_nonedges": 12
+    },
+    {
+      "batches": 1,
+      "fibers_per_batch": 3,
+      "groups": 6,
+      "vertices": 54,
+      "base_edges": 291,
+      "base_contains_F": false,
+      "closed_cross_group_nonedges": 1080,
+      "closed_local_nonedges": 60,
+      "unclosed_local_nonedges": 0
+    }
+  ]
+}

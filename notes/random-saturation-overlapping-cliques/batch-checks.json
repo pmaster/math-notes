@@ -1,0 +1,26 @@
+[
+  {
+    "clique_size": 4,
+    "vertices": 221,
+    "base_edges": 2394,
+    "verified_internal_closures": 558,
+    "verified_external_closures": 21348,
+    "tail_pairs": 10
+  },
+  {
+    "clique_size": 5,
+    "vertices": 221,
+    "base_edges": 2520,
+    "verified_internal_closures": 432,
+    "verified_external_closures": 21348,
+    "tail_pairs": 10
+  },
+  {
+    "clique_size": 6,
+    "vertices": 221,
+    "base_edges": 2628,
+    "verified_internal_closures": 324,
+    "verified_external_closures": 21348,
+    "tail_pairs": 10
+  }
+]
